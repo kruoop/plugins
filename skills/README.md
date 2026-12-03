@@ -53,3 +53,5 @@
 - [waapi](waapi/SKILL.md)
 - [website-to-hyperframes](website-to-hyperframes/SKILL.md)
 - [trendshift-github-trends](trendshift-github-trends/SKILL.md)
+- [betterleaks-thai](betterleaks-thai/SKILL.md)
+- [gitleaks-thai](gitleaks-thai/SKILL.md)
